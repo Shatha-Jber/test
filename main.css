@@ -1,0 +1,23 @@
+ .blog2 i{
+    background-color:E5E5E5 ;
+    border-radius: 50%;
+ }
+ .blog2 span{
+    font-size: 12px;
+    color: gray;
+ }
+ .card-title{
+    font-size: 18px;
+    color: #3A3845;
+ }
+ .card-body p{
+    font-size: 16px;
+    color: #595667;
+ }
+ .card{
+    border: none;
+   
+ }
+.blog{
+    padding-top: 50px;
+}
